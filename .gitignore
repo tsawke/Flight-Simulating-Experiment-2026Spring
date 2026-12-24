@@ -101,3 +101,11 @@ temp/
 *.pth
 *.safetensors
 *.lnk
+
+# Local originals and private course files
+/Flight-Simulating-Experiment-Report-I.pdf
+/Flight-Simulating-Experiment-Report-II.pdf
+/Flight-Simulating-Experiment-Report-III.pdf
+/Flight-Simulating-Experiment-Report-IV.pdf
+/Lab_01/实验1.pdf
+/Lab_01/实验1_已填写.pdf
